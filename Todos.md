@@ -1,5 +1,3 @@
-# TODO/Nice to have
-
 - TODO: report; i18n; allow for reports to be translated
 - TODO: profile; allow basic color/font customization
 - TODO: profile; allow extended report customization via separate json file in profile folder

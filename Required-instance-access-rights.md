@@ -1,5 +1,3 @@
-# Required instance access rights
-
 We use Service Now REST API to read necessary information from the instance. Easiest setup would be to give the account `snc_read_only` and `admin` roles. If that is by any chance not possible, make sure account has read access to the following tables as well as access to the REST API.
 
 ## Load table-field and table-parent information/setup CLI

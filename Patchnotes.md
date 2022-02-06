@@ -1,5 +1,4 @@
-# Patch Notes
-## v0.0.4
+# v0.0.4
 
 - **Updated `nodejs` engine to minimum supported NodeJS version 12.22**
 - Updated GitHub tests to run with NodeJS 12.22, 14.x and 16.x
@@ -16,7 +15,7 @@ This can be overriden with `NOW_ESLINT_PROFILE_HOME` node environment variable
 - Hopefully prepared the profiles for more customization
 
 
-## v0.0.3
+# v0.0.3
 
 - Updated ESLint to v7.8.1
 - Removed use of deprecated ESLint CLI as a preparation for ESLint v8.  
