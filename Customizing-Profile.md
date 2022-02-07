@@ -20,12 +20,12 @@ By creating `resources.json` in your profile, you can extend some details of you
 {
   "overview-resources": [
     {
-      label: "Google",
-      link: "http://www.google.com"
+      "label": "Google",
+      "link": "http://www.google.com"
     },
     {
-      label: "Example domain",
-      link: "http://www.example.com"
+      "label": "Example domain",
+      "link": "http://www.example.com"
     },
   ]
 }
