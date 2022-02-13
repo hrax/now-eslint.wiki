@@ -10,6 +10,7 @@
 - Added Profile class that is used per-instance profile separation
 - Profile separation; profiles are stored in the current user home folder in folder `.now-eslint-profiles` and every profile folder has prefix `profile_`\
 This can be overriden with `NOW_ESLINT_PROFILE_HOME` node environment variable
+- Pretty print profile json data if they need to be edited later manually
 - ESLint can be configured per profile via 'eslint.json' placed in profile directory
 - No resources copied to the profile
 - Hopefully prepared the profiles for more customization

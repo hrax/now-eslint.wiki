@@ -50,6 +50,14 @@ To configure the NOW ESLint to use a specific ESLint configuration file you can 
 
 ```json
 {
-  "overrideConfigFile": "/users/sample/.eslintrc"
+  "overrideConfigFile": "/users/sample-user/.eslintrc"
+}
+```
+
+If you are using ESLint plugins, you will need to point linter to their intallation folder via
+
+```json
+{
+  "resolvePluginsRelativeTo": "/users/sample-user/node_modules/"
 }
 ```
