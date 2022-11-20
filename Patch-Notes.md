@@ -1,6 +1,6 @@
-# v0.0.4
+# v1.0.0
 
-- **Updated `nodejs` engine to minimum supported NodeJS version 12.22**
+- **Updated `nodejs` engine to minimum supported NodeJS version 12.22 or 14 and higher**
 - Updated GitHub tests to run with NodeJS 12.22, 14.x and 16.x
 - Major refactoring and package separation (common ServiceNow objects vs Linter specific)
 - better CLI using commander (see CLI section)
