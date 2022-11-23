@@ -14,6 +14,8 @@ This can be overriden with `NOW_ESLINT_PROFILE_HOME` node environment variable
 - ESLint can be configured per profile via 'eslint.json' placed in profile directory
 - No resources copied to the profile
 - Hopefully prepared the profiles for more customization
+- By Status change chart in the report
+- Linter skips fields containing default dictionary value
 
 
 # v0.0.3
